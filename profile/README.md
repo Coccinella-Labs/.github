@@ -159,6 +159,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-11-30 12:49 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/e6914bcd4e7638256b9a25e1a80c20fb8cab0512...609f94a6640104c1fa741412d0df9512ddcb60b9)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 | 2026-11-30 06:12 UTC | @dependabot[bot] | labeled PR [#977](https://github.com/coccinella-labs/harper/pull/977) (×2) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-11-30 06:12 UTC | @dependabot[bot] | opened PR [#977](https://github.com/coccinella-labs/harper/pull/977) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-11-30 06:11 UTC | @dependabot[bot] | created [a thread](https://github.com/coccinella-labs/harper/pull/976) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
@@ -173,7 +174,6 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-11-29 05:02 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/943) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-11-29 05:02 UTC | @coccinella-labs-harper[bot] | labeled issue [#943: \[chore\] Enable merge queue and consolidate workflow docs](https://github.com/coccinella-labs/harper/issues/943) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-11-29 04:24 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-338.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-338.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-11-29 03:52 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/220553a6178103c6d1eea923609863e4ea43d0d2...a7d5b12e449e5f322db58b0521e3acad19ffe458)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
@@ -181,7 +181,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <br>
 
 <p align="center">
-  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-11-30</sub><!-- LAST_UPDATED:END -->
+  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-01</sub><!-- LAST_UPDATED:END -->
 </p>
 
 <!--
