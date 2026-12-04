@@ -159,6 +159,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-12-04 11:58 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-343.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-343.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-04 04:37 UTC | @github-actions[bot] | published a release nightly-20261204 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261204)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
 | 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/960) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#960: \[audit\] Trace Harper's agent runtime and coding execution…](https://github.com/coccinella-labs/harper/issues/960) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
@@ -173,7 +174,6 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/963) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#963: \[audit\] Verify Harper's search and repository investigati…](https://github.com/coccinella-labs/harper/issues/963) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/962) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#962: \[audit\] Verify approval profiles and safe autonomy enforc…](https://github.com/coccinella-labs/harper/issues/962) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
