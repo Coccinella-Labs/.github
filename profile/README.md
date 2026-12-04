@@ -159,21 +159,21 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
-| 2026-12-03 15:22 UTC | @dependabot[bot] | created [a thread](https://github.com/coccinella-labs/vesper/pull/197) | [coccinella-labs/vesper](https://github.com/coccinella-labs/vesper) |
-| 2026-12-03 15:22 UTC | @github-actions[bot] | labeled PR [#198](https://github.com/coccinella-labs/vesper/pull/198) (×2) | [coccinella-labs/vesper](https://github.com/coccinella-labs/vesper) |
-| 2026-12-03 15:22 UTC | @dependabot[bot] | labeled PR [#198](https://github.com/coccinella-labs/vesper/pull/198) (×2) | [coccinella-labs/vesper](https://github.com/coccinella-labs/vesper) |
-| 2026-12-03 15:21 UTC | @dependabot[bot] | opened PR [#198](https://github.com/coccinella-labs/vesper/pull/198) | [coccinella-labs/vesper](https://github.com/coccinella-labs/vesper) |
-| 2026-12-03 13:34 UTC | @dependabot[bot] | created [a thread](https://github.com/coccinella-labs/clipb/pull/3) | [coccinella-labs/clipb](https://github.com/coccinella-labs/clipb) |
-| 2026-12-03 13:34 UTC | @dependabot[bot] | opened PR [#4](https://github.com/coccinella-labs/clipb/pull/4) | [coccinella-labs/clipb](https://github.com/coccinella-labs/clipb) |
-| 2026-12-03 13:34 UTC | @dependabot[bot] | labeled PR [#4](https://github.com/coccinella-labs/clipb/pull/4) (×2) | [coccinella-labs/clipb](https://github.com/coccinella-labs/clipb) |
-| 2026-12-03 13:34 UTC | @dependabot[bot] | created branch `dependabot/cargo/clap-4.6.10` | [coccinella-labs/clipb](https://github.com/coccinella-labs/clipb) |
-| 2026-12-03 11:13 UTC | @dependabot[bot] | created [a thread](https://github.com/coccinella-labs/release-notes/pull/13) | [coccinella-labs/release-notes](https://github.com/coccinella-labs/release-notes) |
-| 2026-12-03 11:13 UTC | @dependabot[bot] | labeled PR [#14](https://github.com/coccinella-labs/release-notes/pull/14) (×2) | [coccinella-labs/release-notes](https://github.com/coccinella-labs/release-notes) |
-| 2026-12-03 11:13 UTC | @dependabot[bot] | opened PR [#14](https://github.com/coccinella-labs/release-notes/pull/14) | [coccinella-labs/release-notes](https://github.com/coccinella-labs/release-notes) |
-| 2026-12-03 10:14 UTC | @dependabot[bot] | created [a thread](https://github.com/coccinella-labs/craft/pull/2) | [coccinella-labs/craft](https://github.com/coccinella-labs/craft) |
-| 2026-12-03 10:14 UTC | @dependabot[bot] | labeled PR [#3](https://github.com/coccinella-labs/craft/pull/3) (×2) | [coccinella-labs/craft](https://github.com/coccinella-labs/craft) |
-| 2026-12-03 10:14 UTC | @dependabot[bot] | opened PR [#3](https://github.com/coccinella-labs/craft/pull/3) | [coccinella-labs/craft](https://github.com/coccinella-labs/craft) |
-| 2026-12-03 04:21 UTC | @dependabot[bot] | created [a thread](https://github.com/coccinella-labs/gh-tag/pull/12) | [coccinella-labs/gh-tag](https://github.com/coccinella-labs/gh-tag) |
+| 2026-12-04 04:37 UTC | @github-actions[bot] | published a release nightly-20261204 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261204)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
+| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/960) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#960: \[audit\] Trace Harper's agent runtime and coding execution…](https://github.com/coccinella-labs/harper/issues/960) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/967) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#967: \[feature\] Add a deterministic reliability profile for sma…](https://github.com/coccinella-labs/harper/issues/967) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/958) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#958: \[audit\] Verify agent runtime, tools, approvals, coding wo…](https://github.com/coccinella-labs/harper/issues/958) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/965) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#965: \[audit\] Review Harper security boundaries and agent execu…](https://github.com/coccinella-labs/harper/issues/965) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/964) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#964: \[audit\] Assess durable jobs, planning, orchestration, and…](https://github.com/coccinella-labs/harper/issues/964) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/963) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#963: \[audit\] Verify Harper's search and repository investigati…](https://github.com/coccinella-labs/harper/issues/963) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/962) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#962: \[audit\] Verify approval profiles and safe autonomy enforc…](https://github.com/coccinella-labs/harper/issues/962) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
@@ -181,7 +181,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <br>
 
 <p align="center">
-  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-03</sub><!-- LAST_UPDATED:END -->
+  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-04</sub><!-- LAST_UPDATED:END -->
 </p>
 
 <!--
