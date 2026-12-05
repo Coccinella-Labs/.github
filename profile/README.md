@@ -159,6 +159,9 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-12-04 18:42 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/e9bb1da00a3251014dca3ea049e7c92a93b38bf3...4956cfc038eb6ecc3c5186955a3633c158c52739)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
+| 2026-12-04 18:42 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/4f7f87b7ff2a7956ca4fc1b062f929300c90f00c...a5959fc8fc434430df3ffe3b32b7e7d78f6e2349)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
+| 2026-12-04 18:37 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/160d9ac292fbaf411b3edb2f8b0926043d97a25d...eb760d883a4ebb488d7a85d8f121a4b200fdf50d)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 | 2026-12-04 11:58 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-343.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-343.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-04 04:37 UTC | @github-actions[bot] | published a release nightly-20261204 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261204)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
 | 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/960) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
@@ -171,9 +174,6 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#965: \[audit\] Review Harper security boundaries and agent execu…](https://github.com/coccinella-labs/harper/issues/965) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/964) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#964: \[audit\] Assess durable jobs, planning, orchestration, and…](https://github.com/coccinella-labs/harper/issues/964) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/963) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#963: \[audit\] Verify Harper's search and repository investigati…](https://github.com/coccinella-labs/harper/issues/963) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/962) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
@@ -181,7 +181,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <br>
 
 <p align="center">
-  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-04</sub><!-- LAST_UPDATED:END -->
+  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-05</sub><!-- LAST_UPDATED:END -->
 </p>
 
 <!--
