@@ -159,6 +159,10 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-12-06 04:56 UTC | @coccinella-labs-bot[bot] | pushed ([diff](https://github.com/coccinella-labs/bot/compare/9b89032894746b86f8df989c3e46038f71c03f10...fc95b6c2dc346bbf592b91347a566bc848936977)) | [coccinella-labs/bot](https://github.com/coccinella-labs/bot) |
+| 2026-12-06 04:43 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-345.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-345.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-06 00:58 UTC | @github-actions[bot] | published a release nightly-20261206-0058-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261206-0058-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
+| 2026-12-06 00:43 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/cac1c98e6e24476def260a4bb3c03c38aced5730...5797edaa32222c9727aba2853d3d9c26dd4abe04)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 | 2026-12-05 18:34 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/9ec3bbb0ba05ac5ce2641790130e3e366df606a5...cac1c98e6e24476def260a4bb3c03c38aced5730)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 | 2026-12-05 12:15 UTC | @github-actions[bot] | published a release nightly-20261205 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261205)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
 | 2026-12-05 05:05 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-344.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-344.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
@@ -170,10 +174,6 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-12-04 18:42 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/4f7f87b7ff2a7956ca4fc1b062f929300c90f00c...a5959fc8fc434430df3ffe3b32b7e7d78f6e2349)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
 | 2026-12-04 18:37 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/160d9ac292fbaf411b3edb2f8b0926043d97a25d...eb760d883a4ebb488d7a85d8f121a4b200fdf50d)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 | 2026-12-04 11:58 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-343.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-343.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-04 04:37 UTC | @github-actions[bot] | published a release nightly-20261204 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261204)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
-| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/960) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#960: \[audit\] Trace Harper's agent runtime and coding execution…](https://github.com/coccinella-labs/harper/issues/960) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/967) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
