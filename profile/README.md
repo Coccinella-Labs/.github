@@ -159,6 +159,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-12-05 18:34 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/9ec3bbb0ba05ac5ce2641790130e3e366df606a5...cac1c98e6e24476def260a4bb3c03c38aced5730)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 | 2026-12-05 12:15 UTC | @github-actions[bot] | published a release nightly-20261205 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261205)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
 | 2026-12-05 05:05 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-344.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-344.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-05 01:48 UTC | @github-actions[bot] | published a release nightly-20261205-0148-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261205-0148-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
@@ -173,7 +174,6 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/960) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#960: \[audit\] Trace Harper's agent runtime and coding execution…](https://github.com/coccinella-labs/harper/issues/960) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/967) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-03 23:15 UTC | @coccinella-labs-harper[bot] | labeled issue [#967: \[feature\] Add a deterministic reliability profile for sma…](https://github.com/coccinella-labs/harper/issues/967) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
@@ -181,7 +181,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <br>
 
 <p align="center">
-  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-05</sub><!-- LAST_UPDATED:END -->
+  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-06</sub><!-- LAST_UPDATED:END -->
 </p>
 
 <!--
