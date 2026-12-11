@@ -159,21 +159,21 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
-| 2026-12-10 18:36 UTC | @github-actions[bot] | published a release nightly-20261210 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261210)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
-| 2026-12-10 12:30 UTC | @coccinella-labs-harper[bot] | closed issue [#924: Cancellation can be lost when a new command is queued withi…](https://github.com/coccinella-labs/harper/issues/924) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-10 12:30 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/924) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-10 11:59 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-349.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-349.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-10 08:18 UTC | @github-actions[bot] | published a release nightly-20261210-0817-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261210-0817-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
-| 2026-12-10 05:54 UTC | @dependabot[bot] | labeled PR [#980](https://github.com/coccinella-labs/harper/pull/980) (×4) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-10 05:54 UTC | @dependabot[bot] | opened PR [#980](https://github.com/coccinella-labs/harper/pull/980) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-10 05:53 UTC | @dependabot[bot] | created [a thread](https://github.com/coccinella-labs/harper/pull/979) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-10 05:51 UTC | @dependabot[bot] | closed PR [#979](https://github.com/coccinella-labs/harper/pull/979) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-09 19:13 UTC | @dependabot[bot] | labeled PR [#32](https://github.com/coccinella-labs/buildanywhere/pull/32) (×4) | [coccinella-labs/buildanywhere](https://github.com/coccinella-labs/buildanywhere) |
-| 2026-12-09 19:13 UTC | @dependabot[bot] | created branch `dependabot/npm_and_yarn/npm_and_yarn-678b280d76` | [coccinella-labs/buildanywhere](https://github.com/coccinella-labs/buildanywhere) |
-| 2026-12-09 19:13 UTC | @dependabot[bot] | opened PR [#32](https://github.com/coccinella-labs/buildanywhere/pull/32) | [coccinella-labs/buildanywhere](https://github.com/coccinella-labs/buildanywhere) |
-| 2026-12-09 17:44 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/2f78582b14e42f0e276380a34bd5e64dcb1c0a99...2d203bf675f3b6c0d2bf19ebd3d0cf2f2fb38e1f)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
-| 2026-12-09 09:01 UTC | @coccinella-labs-harper[bot] | closed issue [#926: sandbox-exec narrow deny profiles abort on macOS 27; cause…](https://github.com/coccinella-labs/harper/issues/926) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-09 09:01 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/926) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-11 13:12 UTC | @coccinella-labs-harper[bot] | closed issue [#917: \[packaging\] both Homebrew formula surfaces are behind; th…](https://github.com/coccinella-labs/harper/issues/917) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-11 13:12 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/917) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-11 13:12 UTC | @coccinella-labs-harper[bot] | closed issue [#345: Tracked roadmap](https://github.com/coccinella-labs/harper/issues/345) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-11 13:12 UTC | @coccinella-labs-harper[bot] | closed issue [#907: read_file resolves relative paths against the process worki…](https://github.com/coccinella-labs/harper/issues/907) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-11 13:12 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/345) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-11 13:12 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/907) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-11 13:12 UTC | @coccinella-labs-harper[bot] | closed issue [#936: \[P1\] add runtime regression test for sandbox-exec command…](https://github.com/coccinella-labs/harper/issues/936) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-11 13:12 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/936) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-11 13:12 UTC | @coccinella-labs-harper[bot] | closed issue [#939: trim repeated descriptions and implementation history from…](https://github.com/coccinella-labs/harper/issues/939) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-11 13:12 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/939) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-11 12:41 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-350.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-350.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-11 09:43 UTC | @github-actions[bot] | published a release nightly-20261211-0943-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261211-0943-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
+| 2026-12-11 05:54 UTC | @dependabot[bot] | labeled PR [#981](https://github.com/coccinella-labs/harper/pull/981) (×4) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-11 05:54 UTC | @dependabot[bot] | opened PR [#981](https://github.com/coccinella-labs/harper/pull/981) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-11 05:53 UTC | @dependabot[bot] | created [a thread](https://github.com/coccinella-labs/harper/pull/980) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
